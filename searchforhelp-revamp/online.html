@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="nl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Online hulp - Searchforhelp</title>
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="header">
+    <nav class="nav">
+      <a href="/" class="logo">Searchforhelp</a>
+      <div class="nav-links">
+        <a href="/" class="nav-link">Home</a>
+        <a href="/categories.html" class="nav-link">Categorieën</a>
+        <a href="/online.html" class="nav-link active">Online hulp</a>
+        <a href="/about.html" class="nav-link">Over ons</a>
+      </div>
+      <button class="mobile-menu-btn" aria-label="Menu">
+        <span></span><span></span><span></span>
+      </button>
+    </nav>
+  </header>
+  <div class="mobile-nav">
+    <a href="/" class="nav-link">Home</a>
+    <a href="/categories.html" class="nav-link">Categorieën</a>
+    <a href="/online.html" class="nav-link active">Online hulp</a>
+    <a href="/about.html" class="nav-link">Over ons</a>
+  </div>
+
+  <div class="page-header">
+    <div class="page-header-inner">
+      <div class="breadcrumb">
+        <a href="/">Home</a>
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 18l6-6-6-6"/></svg>
+        <span>Online hulp</span>
+      </div>
+      <div class="page-title">
+        <div class="page-title-icon" style="background: rgba(20,184,166,0.12); border-color: rgba(20,184,166,0.25); color: #34d399;">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/>
+          </svg>
+        </div>
+        Online hulp
+      </div>
+      <p class="page-description">Hulplijnen die je kunt bereiken via chat, e-mail of hun website — ideaal als je liever typt dan belt.</p>
+      <div class="online-indicator" style="margin-top: 0.9rem;">
+        <span class="pulse-dot"></span>
+        Online diensten beschikbaar
+      </div>
+    </div>
+  </div>
+
+  <main class="main-content" style="padding-top: 1.5rem;">
+
+    <!-- Filter tabs -->
+    <div id="filterTabs" style="display:flex; gap:0.5rem; margin-bottom:2rem; flex-wrap:wrap;"></div>
+
+    <div id="onlineFullGrid" class="online-grid"></div>
+
+    <!-- Info block -->
+    <div class="info-card" style="margin-top: 2.5rem;">
+      <div class="info-icon" style="background: rgba(20,184,166,0.1); border-color: rgba(20,184,166,0.2); color: #34d399;">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+          <circle cx="12" cy="12" r="10"/><path d="M12 16v-4M12 8h.01"/>
+        </svg>
+      </div>
+      <div class="info-content">
+        <h3>Waarom online hulp?</h3>
+        <p>Niet iedereen kan of wil bellen. Online hulp is een laagdrempelig alternatief waarbij je anoniem en op je eigen tempo contact kunt opnemen.</p>
+        <ul>
+          <li>Geen wachttijden aan de telefoon</li>
+          <li>Anoniem chatten of mailen</li>
+          <li>Hulp op jouw moment — ook 's avonds</li>
+          <li>Terugkijken op het gesprek is mogelijk</li>
+        </ul>
+      </div>
+    </div>
+  </main>
+
+  <footer class="footer">
+    <div class="footer-content">
+      <span class="footer-logo">Searchforhelp</span>
+      <div class="footer-links">
+        <a href="/">Home</a>
+        <a href="/categories.html">Categorieën</a>
+        <a href="/online.html">Online hulp</a>
+        <a href="/about.html">Over ons</a>
+      </div>
+      <p>Searchforhelp 2.0.0 — Alle hulplijnen in Nederland op één plek</p>
+    </div>
+  </footer>
+
+  <script src="data.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>

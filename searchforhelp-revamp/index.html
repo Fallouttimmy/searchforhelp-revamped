@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="nl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Searchforhelp - Alle hulplijnen in Nederland op één plek. Voor mentale gezondheid, misbruik, verslaving, en meer.">
+  <title>Searchforhelp - Vind de juiste hulp</title>
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <!-- Navigation -->
+  <header class="header">
+    <nav class="nav">
+      <a href="/" class="logo">Searchforhelp</a>
+      <div class="nav-links">
+        <a href="/" class="nav-link active">Home</a>
+        <a href="/categories.html" class="nav-link">Categorieën</a>
+        <a href="/online.html" class="nav-link">Online hulp</a>
+        <a href="/about.html" class="nav-link">Over ons</a>
+      </div>
+      <button class="mobile-menu-btn" aria-label="Menu">
+        <span></span><span></span><span></span>
+      </button>
+    </nav>
+  </header>
+
+  <div class="mobile-nav">
+    <a href="/" class="nav-link active">Home</a>
+    <a href="/categories.html" class="nav-link">Categorieën</a>
+    <a href="/online.html" class="nav-link">Online hulp</a>
+    <a href="/about.html" class="nav-link">Over ons</a>
+  </div>
+
+  <!-- Hero -->
+  <section class="hero">
+    <div class="hero-grid-lines"></div>
+    <div class="hero-content">
+
+      <div class="hero-eyebrow">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+          <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/>
+        </svg>
+        Gratis · Vertrouwelijk · 24/7
+      </div>
+
+      <h1>Vind de juiste hulp<br><em>wanneer je het nodig hebt</em></h1>
+
+      <p class="hero-subtitle">
+        Alle hulplijnen in Nederland op één plek — voor mentale gezondheid,
+        misbruik, verslaving, en meer. Anoniem en gratis.
+      </p>
+
+      <div class="search-container">
+        <svg class="search-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+          <circle cx="11" cy="11" r="8"/><path d="m21 21-4.35-4.35"/>
+        </svg>
+        <input type="search" id="searchInput" placeholder="Waar heb je hulp bij nodig?" class="search-input" autocomplete="off">
+        <button id="clearSearch" class="clear-search" style="display:none;">×</button>
+      </div>
+
+      <div class="emergency-buttons">
+        <a href="tel:112" class="btn btn-emergency">
+          <svg class="btn-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/>
+          </svg>
+          112 · Noodgeval
+        </a>
+        <a href="tel:113" class="btn btn-secondary">
+          <svg class="btn-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/>
+          </svg>
+          113 · Zelfmoordpreventie
+        </a>
+        <a href="tel:088-0767000" class="btn btn-secondary">
+          <svg class="btn-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/>
+            <path d="M23 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/>
+          </svg>
+          Sensoor · Luisterlijn
+        </a>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- Main -->
+  <main class="main-content">
+
+    <!-- Search Results (hidden by default) -->
+    <div id="searchResults" class="search-results" style="display:none;">
+      <div class="section-header">
+        <h2 class="section-title" id="searchResultsTitle">Zoekresultaten</h2>
+        <button id="clearSearchBtn" class="btn btn-ghost">Wis zoekopdracht</button>
+      </div>
+      <div id="searchResultsList" class="helplines-list"></div>
+    </div>
+
+    <!-- Main content (shown by default) -->
+    <div id="mainContent">
+
+      <!-- Categories -->
+      <section class="section">
+        <div class="section-header">
+          <h2 class="section-title">Categorieën</h2>
+          <a href="/categories.html" class="btn btn-ghost">
+            Bekijk alle
+            <svg class="btn-icon-right" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <path d="M5 12h14M12 5l7 7-7 7"/>
+            </svg>
+          </a>
+        </div>
+        <div id="categoriesGrid" class="categories-grid"></div>
+      </section>
+
+      <!-- Online Help Section -->
+      <section class="online-section">
+        <div class="online-section-header">
+          <div class="section-title-wrap">
+            <h2 class="section-title">Online hulp</h2>
+            <span class="online-indicator">
+              <span class="pulse-dot"></span>
+              Beschikbaar via chat &amp; internet
+            </span>
+          </div>
+          <a href="/online.html" class="btn btn-ghost">
+            Alles bekijken
+            <svg class="btn-icon-right" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <path d="M5 12h14M12 5l7 7-7 7"/>
+            </svg>
+          </a>
+        </div>
+        <div id="onlineGrid" class="online-grid"></div>
+      </section>
+
+      <!-- Featured Helplines -->
+      <section class="section">
+        <div class="section-header">
+          <h2 class="section-title">Veelgebruikte hulplijnen</h2>
+        </div>
+        <div id="featuredHelplines" class="helplines-list"></div>
+      </section>
+
+      <!-- Info -->
+      <section class="section">
+        <div class="info-card">
+          <div class="info-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <circle cx="12" cy="12" r="10"/><path d="M12 16v-4M12 8h.01"/>
+            </svg>
+          </div>
+          <div class="info-content">
+            <h3>Hoe werkt Searchforhelp?</h3>
+            <p>Searchforhelp verzamelt alle hulplijnen in Nederland op één plek. Zoek op onderwerp, blader door categorieën of bel direct naar een hulplijn.</p>
+            <ul>
+              <li>Alle telefoonnummers zijn direct te bellen</li>
+              <li>Veel hulplijnen zijn 24/7 bereikbaar</li>
+              <li>De meeste hulplijnen zijn gratis</li>
+              <li>Je kunt anoniem bellen</li>
+              <li>Online chat beschikbaar via meerdere diensten</li>
+            </ul>
+          </div>
+        </div>
+      </section>
+
+    </div>
+  </main>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="footer-content">
+      <span class="footer-logo">Searchforhelp</span>
+      <div class="footer-links">
+        <a href="/">Home</a>
+        <a href="/categories.html">Categorieën</a>
+        <a href="/online.html">Online hulp</a>
+        <a href="/about.html">Over ons</a>
+      </div>
+      <p>Searchforhelp 2.0.0 — Alle hulplijnen in Nederland op één plek</p>
+      <p>Let op: Searchforhelp biedt zelf geen hulpverlening. Wij verzamelen alleen informatie over bestaande hulplijnen.</p>
+    </div>
+  </footer>
+
+  <script src="data.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>

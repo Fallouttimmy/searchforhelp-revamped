@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="nl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Categorie - Searchforhelp</title>
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="header">
+    <nav class="nav">
+      <a href="/" class="logo">Searchforhelp</a>
+      <div class="nav-links">
+        <a href="/" class="nav-link">Home</a>
+        <a href="/categories.html" class="nav-link">Categorieën</a>
+        <a href="/online.html" class="nav-link">Online hulp</a>
+        <a href="/about.html" class="nav-link">Over ons</a>
+      </div>
+      <button class="mobile-menu-btn" aria-label="Menu">
+        <span></span><span></span><span></span>
+      </button>
+    </nav>
+  </header>
+  <div class="mobile-nav">
+    <a href="/" class="nav-link">Home</a>
+    <a href="/categories.html" class="nav-link">Categorieën</a>
+    <a href="/online.html" class="nav-link">Online hulp</a>
+    <a href="/about.html" class="nav-link">Over ons</a>
+  </div>
+
+  <div id="categoryHeader" class="page-header">
+    <div class="page-header-inner">
+      <div class="breadcrumb">
+        <a href="/">Home</a>
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 18l6-6-6-6"/></svg>
+        <a href="/categories.html">Categorieën</a>
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 18l6-6-6-6"/></svg>
+        <span id="categoryTitle">Categorie</span>
+      </div>
+      <div class="page-title">
+        <div id="categoryIcon" class="page-title-icon"></div>
+        <span id="categoryTitle2">Categorie</span>
+      </div>
+      <p id="categoryDescription" class="page-description"></p>
+      <div id="helplineCount" class="count-badge"></div>
+    </div>
+  </div>
+
+  <main class="main-content" style="padding-top: 1rem;">
+    <div id="categoryHelplines" class="helplines-list"></div>
+    <div id="notFound" class="not-found" style="display:none;">
+      <h3>Categorie niet gevonden</h3>
+      <p>De categorie die je zoekt bestaat niet. Ga terug naar alle categorieën.</p>
+      <a href="/categories.html" class="btn btn-primary">Bekijk alle categorieën</a>
+    </div>
+  </main>
+
+  <footer class="footer">
+    <div class="footer-content">
+      <span class="footer-logo">Searchforhelp</span>
+      <div class="footer-links">
+        <a href="/">Home</a>
+        <a href="/categories.html">Categorieën</a>
+        <a href="/online.html">Online hulp</a>
+        <a href="/about.html">Over ons</a>
+      </div>
+      <p>Searchforhelp 2.0.0 — Alle hulplijnen in Nederland op één plek</p>
+    </div>
+  </footer>
+
+  <script src="data.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
